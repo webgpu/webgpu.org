@@ -40,7 +40,7 @@ There are also implementations of WebGPU in other languages, for both WebAssembl
 - 🤝 [WebGPU Fundamentals](https://webgpufundamentals.org/) - tutorials and articles on many WebGPU and graphics topics
 - 🤝 [Tour of WGSL](https://google.github.io/tour-of-wgsl/) - tutorials on WGSL (WebGPU Shading Language)
 - 🤝 [Get started with GPU Compute on the Web](https://developer.chrome.com/docs/capabilities/web-apis/gpu-compute)
-- 🤝 [Build a app with WebGPU](https://developer.chrome.com/docs/web-platform/webgpu/build-app) - Cross-compiled for Wasm + native
+- 🤝 [Build an app with WebGPU](https://developer.chrome.com/docs/web-platform/webgpu/build-app) - Cross-compiled for Wasm + native
 - 🌐 [Learn WebGPU](https://eliemichel.github.io/LearnWebGPU/) (Elie Michel) - C++
 - 🌐 [Raw WebGPU](https://alain.xyz/blog/raw-webgpu) (Alain Galvan)
 - 🌐 [All the cores, none of the canvas](https://surma.dev/things/webgpu/) (Surma)
@@ -78,9 +78,8 @@ There are also implementations of WebGPU in other languages, for both WebAssembl
 
 # Community Events
 
-- Upcoming:
-  - [2026-11-05 WebGPU Community Meetup Paris](https://rsvp.withgoogle.com/events/webgpu-meetup) - Informal community gathering following the W3C Working Group meeting.
 - Past meetups &amp; presentations:
+  - [2026-11-05 WebGPU Community Meetup Paris](https://rsvp.withgoogle.com/events/webgpu-meetup) - Informal community gathering following the W3C Working Group meeting.
   - 2026-07 SIGGRAPH - [video](https://www.youtube.com/watch?v=3YP5Ck-7NZk), [slides](https://www.khronos.org/assets/uploads/developers/presentations/WebGL%2BWebGPU_-_SIGGRAPH_Jul26.pdf)
   - [2026-03 GDC](https://www.khronos.org/events/3d-on-the-web-2026)
   - 2025-07 SIGGRAPH - [video](https://www.youtube.com/watch?v=gdMtgJTe1qY), [slides](https://www.khronos.org/assets/uploads/developers/presentations/WebGL%2BWebGPU_SIGGRAPH_2025.pdf)
