@@ -102,6 +102,7 @@ There are also implementations of WebGPU in other languages, for both WebAssembl
   - 🤝 [PlayCanvas](https://blog.playcanvas.com/build-webgpu-apps-today-with-playcanvas/)
   - 🤝 [Toucan](https://github.com/google/toucan)
   - 🌐 [React Native WebGPU](https://github.com/wcandillon/react-native-webgpu)
+  - 🌐 [ThorVG](https://github.com/thorvg/thorvg)
 - Machine Learning
   - 🌐 [TensorFlow.js](https://github.com/tensorflow/tfjs)
   - 🌐 [ONNX Runtime](https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html)
